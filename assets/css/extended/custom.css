@@ -1,0 +1,11 @@
+/* Tweaking details shortcode to have some margin when opened */
+
+.post-content details[open] {
+  padding-bottom: var(--content-gap);
+}
+
+/* opacity transition looks jerky with the above */
+.post-content details::details-content {
+  transition: none;
+}
+

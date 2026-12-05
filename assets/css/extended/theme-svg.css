@@ -1,0 +1,3 @@
+[data-theme="dark"] .post-content .theme-svg-invert {
+  filter: invert(1);
+}
