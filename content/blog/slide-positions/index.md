@@ -121,9 +121,7 @@ loading="lazy"
 title="Example plot with lip bend"
 caption="See on"
 attr="SlidePositions"
-attrlink="https://slidepositions.com/plot?notesString=C3-C2%28C%29&valvesString=Bb%2FF&topSlideNote=Bb1%2B15&bottomSlideNote=E1-10&lipBendStartNote=Db2&lipBendStopNote=Bb1&title=Lip+Bend+Example&subdivision=quarter&renderMode=plot&showNoteLabels=true"
-
-> }}
+attrlink="https://slidepositions.com/plot?notesString=C3-C2%28C%29&valvesString=Bb%2FF&topSlideNote=Bb1%2B15&bottomSlideNote=E1-10&lipBendStartNote=Db2&lipBendStopNote=Bb1&title=Lip+Bend+Example&subdivision=quarter&renderMode=plot&showNoteLabels=true" >}}
 
 {{< figure
 src="./assets/lip-bend-example-zoom.webp"
@@ -133,9 +131,7 @@ loading="lazy"
 title="Lip bend display"
 caption="See on"
 attr="SlidePositions"
-attrlink="https://slidepositions.com/plot?notesString=C3-C2%28C%29&valvesString=Bb%2FF&topSlideNote=Bb1%2B15&bottomSlideNote=E1-10&lipBendStartNote=Db2&lipBendStopNote=Bb1&title=Lip+Bend+Example&subdivision=quarter&renderMode=plot&showNoteLabels=true"
-
-> }}
+attrlink="https://slidepositions.com/plot?notesString=C3-C2%28C%29&valvesString=Bb%2FF&topSlideNote=Bb1%2B15&bottomSlideNote=E1-10&lipBendStartNote=Db2&lipBendStopNote=Bb1&title=Lip+Bend+Example&subdivision=quarter&renderMode=plot&showNoteLabels=true" >}}
 
 ### Speed of sound
 
@@ -166,9 +162,7 @@ loading="lazy"
 title="Graph of the change in resonant frequency while warming up"
 caption="Red for flow-controlled generators (flutes), black for pressure controlled (other wind instruments like trombones). Dashed lines are standard deviations. See more at the"
 attr="UNSW website"
-attrlink="https://www.phys.unsw.edu.au/jw/warming.html"
-
-> }}
+attrlink="https://www.phys.unsw.edu.au/jw/warming.html" >}}
 
 ### False tones
 
@@ -203,9 +197,7 @@ alt="Graph of the impedance curve for three trombones."
 loading="lazy"
 title="Measured impedance plots for Rath R10 (blue), R4 (red) & R9 (black)"
 attr="A. Braden, Bore optimisation and impedance modelling of brass musical instruments"
-attrlink="https://www.acoustics.ed.ac.uk/wp-content/uploads/Theses/Braden_Alistair__PhDThesis_UniversityOfEdinburgh_2006.pdf"
-
-> }}
+attrlink="https://www.acoustics.ed.ac.uk/wp-content/uploads/Theses/Braden_Alistair__PhDThesis_UniversityOfEdinburgh_2006.pdf" >}}
 
 ## The software
 
