@@ -251,8 +251,12 @@ much no AI, only in an advisory capacity. I was using AI significantly at work a
 wanted to figure some stuff out on my own. In retrospect, having the AI actually write some more
 of the "bones" of the site might have led to a better design, but eh it works. Towards the end
 I used AI in a few of the places where I was not as experienced with like trying to fix more niche
-d3, verovio, or other UI bugs. I did not use AI for the logo though! I actually hand wrote the
+D3, Verovio, or other UI bugs. I did not use AI for the logo though! I actually hand wrote the
 SVG code based on a drawing. Probably not the best way to do it, but it worked for me.
+
+{{% opinion %}}
+It is ok to use AI how you like. But use forethought depending on scope, like any other tool.
+{{% /opinion %}}
 
 ### Going forward
 
