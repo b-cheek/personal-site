@@ -95,7 +95,7 @@ of life changes that I had to implement myself, but for the most part, actual we
 
 ### Cloudflare
 
-The final step is hosting. I've recently switched to using a Cloudflare for my web projects for a handful of reasons:
+The final step is hosting. I've recently switched to using Cloudflare for my web projects for a handful of reasons:
 
 | Simplicity         | Availability & Reliability | Predictable Costs |
 | :----------------- | :------------------------- | :---------------- |
@@ -103,7 +103,7 @@ The final step is hosting. I've recently switched to using a Cloudflare for my w
 | GitLab integration | Anycast edge & failover    | Rate limiting     |
 | DNS & registrar    | Well established           | No egress fees    |
 
-Beside a few setbacks trying to make Hugo and the recently overhauled Cloudflare workers to work together,
+Besides a few setbacks trying to make Hugo and the recently overhauled Cloudflare workers to work together,
 the hosting has been a pretty painless process.
 
 ## Conclusion

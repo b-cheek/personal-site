@@ -26,7 +26,7 @@ showCodeCopyButtons: true
 ### The origins
 
 One day in the University of South Carolina school of music, my wonderful
-girlfriend Taylor and I were to discussing what slide positions may be
+girlfriend Taylor and I were discussing what slide positions may be
 best to perform a certain trill on bass trombone. This led me to write
 a python script to determine all the possible slide positions for these notes.
 I don't remember the repertoire, and don't believe my advice was
@@ -88,11 +88,10 @@ to represent this is:
 
 (Fletcher & Rossing, 1998)
 
-
-* _f_ = Frequency
-* _n_ = Partial (harmonic) number
-* _v_ = Speed of sound
-* _L_ = Length of the cylinder
+- _f_ = Frequency
+- _n_ = Partial (harmonic) number
+- _v_ = Speed of sound
+- _L_ = Length of the cylinder
 
 This is how we can exactly say what notes can be produced in a certain slide position,
 and vice versa. There are some extra details with the speed of sound that we will
@@ -116,25 +115,27 @@ so on plots I show a dashed line extending beyond the instrument's length with a
 indicate the extra distance the slide would need to go that is compensated by the lip bend.
 
 {{< figure
-    src="./assets/lip-bend-example.webp"
-    alt="Lip bend in SlidePositions."
-    loading="lazy"
-    title="Example plot with lip bend"
-    caption="See on"
-    attr="SlidePositions"
-    attrlink="https://slidepositions.com/plot?notesString=C3-C2%28C%29&valvesString=Bb%2FF&topSlideNote=Bb1%2B15&bottomSlideNote=E1-10&lipBendStartNote=Db2&lipBendStopNote=Bb1&title=Lip+Bend+Example&subdivision=quarter&renderMode=plot&showNoteLabels=true"
->}}
+src="./assets/lip-bend-example.webp"
+alt="Lip bend in SlidePositions."
+loading="lazy"
+title="Example plot with lip bend"
+caption="See on"
+attr="SlidePositions"
+attrlink="https://slidepositions.com/plot?notesString=C3-C2%28C%29&valvesString=Bb%2FF&topSlideNote=Bb1%2B15&bottomSlideNote=E1-10&lipBendStartNote=Db2&lipBendStopNote=Bb1&title=Lip+Bend+Example&subdivision=quarter&renderMode=plot&showNoteLabels=true"
+
+> }}
 
 {{< figure
-    src="./assets/lip-bend-example-zoom.webp"
-    alt="Lip bend (zoomed in) in SlidePositions."
-    width=50%
-    loading="lazy"
-    title="Lip bend display"
-    caption="See on"
-    attr="SlidePositions"
-    attrlink="https://slidepositions.com/plot?notesString=C3-C2%28C%29&valvesString=Bb%2FF&topSlideNote=Bb1%2B15&bottomSlideNote=E1-10&lipBendStartNote=Db2&lipBendStopNote=Bb1&title=Lip+Bend+Example&subdivision=quarter&renderMode=plot&showNoteLabels=true"
->}}
+src="./assets/lip-bend-example-zoom.webp"
+alt="Lip bend (zoomed in) in SlidePositions."
+width=50%
+loading="lazy"
+title="Lip bend display"
+caption="See on"
+attr="SlidePositions"
+attrlink="https://slidepositions.com/plot?notesString=C3-C2%28C%29&valvesString=Bb%2FF&topSlideNote=Bb1%2B15&bottomSlideNote=E1-10&lipBendStartNote=Db2&lipBendStopNote=Bb1&title=Lip+Bend+Example&subdivision=quarter&renderMode=plot&showNoteLabels=true"
+
+> }}
 
 ### Speed of sound
 
@@ -148,26 +149,26 @@ separated by the exact distance to go down one semitone (half step, minor 2nd, 1
 As a result, changing the speed of sound to whatever we like will not impact the relative
 distance between slide positions.
 
-Another consideration that I did _not_ take is that the temperature (and thus speed of sound) 
+Another consideration that I did _not_ take is that the temperature (and thus speed of sound)
 is different inside a trombone as you blow through it, compared to the air outside,
 and will typically be a decreasing gradient from the mouthpiece to the end of the bell.
 For the reasons stated above, I did not consider this in the calculations,
-opting to use a reasonable speed of sound value (345 m/s) from UNSW's 
+opting to use a reasonable speed of sound value (345 m/s) from UNSW's
 [excellent page on brass acoustics](https://www.phys.unsw.edu.au/jw/brassacoustics.html).
 This value is used sparsely elsewhere in the research of Henri Boutin, presumably
 as an approximation slightly more accurate for the air inside a trombone compared
 to the typical value of 343 m/s.
 
 {{< figure
-    src="assets/f(t).webp"
-    alt="Graph of the change in resonant frequency while warming up."
-    loading="lazy"
-    title="Graph of the change in resonant frequency while warming up"
-    caption="Red for flow-controlled generators (flutes), black for pressure controlled (other wind instruments like trombones). Dashed lines are standard deviations. See more at the"
-    attr="UNSW website"
-    attrlink="https://www.phys.unsw.edu.au/jw/warming.html"
->}}
+src="assets/f(t).webp"
+alt="Graph of the change in resonant frequency while warming up."
+loading="lazy"
+title="Graph of the change in resonant frequency while warming up"
+caption="Red for flow-controlled generators (flutes), black for pressure controlled (other wind instruments like trombones). Dashed lines are standard deviations. See more at the"
+attr="UNSW website"
+attrlink="https://www.phys.unsw.edu.au/jw/warming.html"
 
+> }}
 
 ### False tones
 
@@ -197,20 +198,21 @@ and audio (observe tuning at certain slide lengths) to attempt to create a more 
 for a certain individual and instrument, but that would justify its own project.
 
 {{< figure
-    src="assets/impedance-variation.webp"
-    alt="Graph of the impedance curve for three trombones."
-    loading="lazy"
-    title="Measured impedance plots for Rath R10 (blue), R4 (red) & R9 (black)"
-    attr="A. Braden, Bore optimisation and impedance modelling of brass musical instruments"
-    attrlink="https://www.acoustics.ed.ac.uk/wp-content/uploads/Theses/Braden_Alistair__PhDThesis_UniversityOfEdinburgh_2006.pdf"
->}}
+src="assets/impedance-variation.webp"
+alt="Graph of the impedance curve for three trombones."
+loading="lazy"
+title="Measured impedance plots for Rath R10 (blue), R4 (red) & R9 (black)"
+attr="A. Braden, Bore optimisation and impedance modelling of brass musical instruments"
+attrlink="https://www.acoustics.ed.ac.uk/wp-content/uploads/Theses/Braden_Alistair__PhDThesis_UniversityOfEdinburgh_2006.pdf"
+
+> }}
 
 ## The software
 
 ### Optimal slide path calculation
 
 The original concept of the optimal slide path was to find a path in which the slide travels the least distance possible.
-The simplest decision here was to implement the [Viterbi algorithm](https://en.wikipedia.org/wiki/Monte_Carlo_method), which uses dynamic programming to efficiently
+The simplest decision here was to implement the [Viterbi algorithm](https://en.wikipedia.org/wiki/Viterbi_algorithm), which uses dynamic programming to efficiently
 determine a most probable sequence given certain emission and transition costs. For minimum slide travel, this is a
 simple transition cost based on the change in slide position.
 
@@ -228,11 +230,12 @@ stands out as a promising solution. This is going to require an overhaul of the 
 alongside a few other improvements.
 
 My to do list:
-* expand ground truth data set
-* implement N-best Viterbi implementation to present multiple options
-* averaged [structured Perceptron](https://en.wikipedia.org/wiki/Perceptron) approach to improve algorithm tuning
-* L2 regularized linear CRF ([conditional random field](https://en.wikipedia.org/wiki/Conditional_random_field)) approach to get confidence values
-* tuning of implementation per user based on their own preferences
+
+- expand ground truth data set
+- implement N-best Viterbi implementation to present multiple options
+- averaged [structured Perceptron](https://en.wikipedia.org/wiki/Perceptron) approach to improve algorithm tuning
+- L2 regularized linear CRF ([conditional random field](https://en.wikipedia.org/wiki/Conditional_random_field)) approach to get confidence values
+- tuning of implementation per user based on their own preferences
 
 ### Design
 
@@ -245,20 +248,19 @@ For most of the work, the goal is to leverage some existing tool
 to write boilerplate in line with best practice. For this project
 this is what that looked like:
 
-* state / UI / routing: [React](https://react.dev/)
-* component library: [Mantine](https://mantine.dev/)
-* input / validation: [React Hook Form](https://react-hook-form.com/) + [Zod](https://zod.dev/)
-* rendering: [D3](https://d3js.org/) + [Verovio](https://www.verovio.org/index.xhtml)
+- state / UI / routing: [React](https://react.dev/)
+- component library: [Mantine](https://mantine.dev/)
+- input / validation: [React Hook Form](https://react-hook-form.com/) + [Zod](https://zod.dev/)
+- rendering: [D3](https://d3js.org/) + [Verovio](https://www.verovio.org/index.xhtml)
 
 Also these days probably always worth talking about AI. I have been working on this on and
 off for a while, and my usage of AI has changed throughout. Towards the start I was using pretty
 much no AI, only in an advisory capacity. I was using AI significantly at work and mostly just
 wanted to figure some stuff out on my own. In retrospect, having the AI actually write some more
-of the "bones" of the site might have lead to a better design, but eh it works. Towards the end
+of the "bones" of the site might have led to a better design, but eh it works. Towards the end
 I used AI in a few of the places where I was not as experienced with like trying to fix more niche
 d3, verovio, or other UI bugs. I did not use AI for the logo though! I actually hand wrote the
 SVG code based on a drawing. Probably not the best way to do it, but it worked for me.
-
 
 ### Going forward
 
